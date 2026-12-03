@@ -61,5 +61,14 @@ class VerifyFormula(unittest.TestCase):
         )
 
 
+class FormulaCi(unittest.TestCase):
+    def test_the_temporary_tap_is_trusted_before_homebrew_loads_from_it(self):
+        # v1.0.16: "Refusing to load formula local/verify/wizard from untrusted tap".
+        steps = (HERE.parent / ".github" / "workflows" / "formula-ci.yml").read_text()
+        trust = steps.index("brew trust --tap local/verify")
+        self.assertLess(steps.index("brew tap-new"), trust)
+        self.assertLess(trust, steps.index("brew audit"))
+
+
 if __name__ == "__main__":
     unittest.main()

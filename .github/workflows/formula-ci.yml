@@ -48,6 +48,8 @@ jobs:
           export HOMEBREW_NO_AUTO_UPDATE=1 HOMEBREW_NO_INSTALL_FROM_API=1 HOMEBREW_NO_ANALYTICS=1
           if [ "$RUNNER_OS" = Linux ]; then eval "$(/home/linuxbrew/.linuxbrew/bin/brew shellenv)"; fi
           brew tap-new --no-git local/verify
+          # Homebrew 6 refuses to load a formula from a tap nobody trusted.
+          brew trust --tap local/verify
           cp Formula/wizard.rb "$(brew --repository local/verify)/Formula/wizard.rb"
           brew audit --strict --formula local/verify/wizard
           brew install --formula local/verify/wizard
