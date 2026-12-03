@@ -8,23 +8,23 @@ class Wizard < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Wizard-AIA/Wizard-w2/releases/download/v1.0.15/Wizard-v1.0.15-darwin-arm64.zip"
-      sha256 "cfcc5fdaf57512c01f08a576f7e8653e42bf3c890c1ebb8b01592116091ac639"
+      url "https://github.com/Wizard-AIA/Wizard-w2/releases/download/v1.0.16/Wizard-v1.0.16-darwin-arm64.zip"
+      sha256 "aea62d705b5bd1672f9c53daff9b7acb3354f75ed5bf3553b1847973759a5733"
     end
     on_intel do
-      url "https://github.com/Wizard-AIA/Wizard-w2/releases/download/v1.0.15/Wizard-v1.0.15-darwin-amd64.zip"
-      sha256 "ec93d7cfddfac8c8759b69c3f86029e4441f68806dcd3de8f401a16e3fb33372"
+      url "https://github.com/Wizard-AIA/Wizard-w2/releases/download/v1.0.16/Wizard-v1.0.16-darwin-amd64.zip"
+      sha256 "e7f51a8ed1172f99bc7d7dbfb5ff40a3e8fbe475612795fe7ccbdf979aae64bb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Wizard-AIA/Wizard-w2/releases/download/v1.0.15/Wizard-v1.0.15-linux-arm64.zip"
-      sha256 "7ba17be4e63f32185e3dbe1e2e0d001ee7097eb03460126a69d41f3c26229868"
+      url "https://github.com/Wizard-AIA/Wizard-w2/releases/download/v1.0.16/Wizard-v1.0.16-linux-arm64.zip"
+      sha256 "9da114d058904ab2356610aec2f3683e47e9aaf33051f47afdbdb1eaac7c5818"
     end
     on_intel do
-      url "https://github.com/Wizard-AIA/Wizard-w2/releases/download/v1.0.15/Wizard-v1.0.15-linux-amd64.zip"
-      sha256 "5888ac9d0cf787c6897c8af08bf79b145a9c31770d8fffe3d8dfaee1605f1597"
+      url "https://github.com/Wizard-AIA/Wizard-w2/releases/download/v1.0.16/Wizard-v1.0.16-linux-amd64.zip"
+      sha256 "55f5971dc061f839e2e79614e5596db558ba9f0c1326cd63f5146ee1e869181f"
     end
   end
 
