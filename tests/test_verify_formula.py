@@ -67,7 +67,7 @@ class FormulaCi(unittest.TestCase):
         steps = (HERE.parent / ".github" / "workflows" / "formula-ci.yml").read_text()
         trust = steps.index("brew trust --tap local/verify")
         self.assertLess(steps.index("brew tap-new"), trust)
-        self.assertLess(trust, steps.index("brew audit"))
+        self.assertLess(trust, steps.index("brew audit --strict"))
 
 
 if __name__ == "__main__":
