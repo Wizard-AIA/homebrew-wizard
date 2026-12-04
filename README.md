@@ -43,10 +43,12 @@ If something looks wrong, run `wizard doctor`: it checks the installation and sa
 
 ## 🔄 Upgrading
 
+**Back up before upgrading to v1.0.16.** Homebrew can remove the previous installation, including chat history, memory, and uploaded files stored there. Follow the [v1.0.16 backup and restore steps](https://github.com/Wizard-AIA/Wizard-w2/releases/tag/v1.0.16#back-up-your-history-before-upgrading) before running:
+
 ```bash
 brew update
 brew upgrade wizard
-wizard init       # rebuilds dependencies for the new version; your settings are kept
+wizard init       # rebuilds dependencies for the new version
 ```
 
 `wizard update` does not manage a Homebrew install (Homebrew owns those files) and prints the command above instead.
@@ -54,6 +56,8 @@ wizard init       # rebuilds dependencies for the new version; your settings are
 ---
 
 ## 🗑 Uninstalling
+
+If you're uninstalling v1.0.16, [back up any local history, memory, and uploads you want to keep](https://github.com/Wizard-AIA/Wizard-w2/releases/tag/v1.0.16#back-up-your-history-before-upgrading) before removing the installation.
 
 ```bash
 brew uninstall wizard
