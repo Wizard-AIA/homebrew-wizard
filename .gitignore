@@ -6,3 +6,8 @@ skills-lock.json
 
 # Python bytecode
 __pycache__/
+
+# Local agent instruction files: kept on the maintainer's machine, not published.
+AGENTS.md
+CLAUDE.md
+GEMINI.md
